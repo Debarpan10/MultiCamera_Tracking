@@ -1,0 +1,24 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+aiofiles==23.2.1
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# Computer Vision
+ultralytics>=8.2.0
+opencv-python-headless==4.9.0.80
+Pillow==10.3.0
+
+# Deep Learning (ReID)
+torch>=2.1.0
+torchvision>=0.16.0
+torchreid
+
+# Math / Matching
+scipy==1.13.0
+numpy>=1.24.0
+
+# Utilities
+python-dotenv==1.0.1
+loguru==0.7.2

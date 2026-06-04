@@ -1,0 +1,27 @@
+# Python virtual environments and caches
+**/venv/
+**/__pycache__/
+
+# Local configuration
+**/.env
+
+# Large archives and temporary ZIP files
+**/*.zip
+
+# Runtime logs, uploads, and outputs (anywhere in the project)
+**/logs/
+**/uploads/
+**/outputs/
+
+# Large model weights (YOLO/OSNet pt & onnx files)
+**/models/weights/**/*.pt
+**/models/weights/**/*.onnx
+
+# Frontend dependencies and builds
+**/node_modules/
+**/dist/
+
+# OS-specific files
+**/[Dd]ebug/
+.DS_Store
+Thumbs.db
